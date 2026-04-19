@@ -1,4 +1,4 @@
-Log in as an administrator and select **Settings** from the top right of the screen, then **Manage Teacher** to open the "Manage Teacher" dialog.
+Log in as an administrator and select **Settings** from the top right of the screen, then **Manage Teacher** to open the `Manage Teacher` dialog.
 
 <img width="726" height="379" alt="image" src="https://github.com/user-attachments/assets/28036211-e033-42dc-a33e-195a68695598" />
 
