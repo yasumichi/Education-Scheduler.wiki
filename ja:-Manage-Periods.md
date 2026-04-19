@@ -1,6 +1,6 @@
 # 時限の設定
 
-管理者でログインし、画面右上の `Settings`、`Manage Periods` の順にメニューを選択すると`時限設定` のダイアログが開きます。
+管理者でログインし、画面右上の `設定`、`時限設定` の順にメニューを選択すると`時限設定` のダイアログが開きます。
 
 <img width="856" height="884" alt="image" src="https://github.com/user-attachments/assets/3c1d10ac-8ee7-4ce5-860c-c980f6eeb056" />
 
