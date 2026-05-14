@@ -19,3 +19,4 @@
 - Subject (Large)
 - Subject (Middle)
 - Subject (Small)
+- Equipment
