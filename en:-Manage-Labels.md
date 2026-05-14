@@ -17,3 +17,4 @@ You can configure the actual display labels for the following items shown in res
   * Subject (Large)
   * Subject (Middle)
   * Subject (Small)
+  * Equipment
